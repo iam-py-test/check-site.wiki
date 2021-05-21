@@ -1,0 +1,2 @@
+Check site is a browser extension which shows reports from common blocklists and provides links to scans of the current page. <br/>
+It **does not** block sites; it only shows a report about them. For best security, you should use Check Site alongside of 
