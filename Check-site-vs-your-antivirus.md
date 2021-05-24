@@ -26,6 +26,11 @@ Note: This may not be true for all Antivirus providers, and depends on the setup
 - Antivirus: Yes (some)
 - uBlock Origin: No
 
+#### Scans downloads
+- Check site: No
+- Antivirus: Yes (most provide some download scanning)
+- uBlock Origin: No
+
 #### Requires an internet connection
 - Check site: Yes (Only URLHaus works offline - will add more caching)
 - Antivirus: Yes (some)
@@ -38,5 +43,5 @@ Note: This may not be true for all Antivirus providers, and depends on the setup
 
 #### Cross platform
 - Check site: Yes
-- Antivirus: No (although some antimalware-extensions can be installed separate of their app)
+- Antivirus: No (although some antimalware extensions can be installed separate of their app)
 - uBlock Origin: Yes
