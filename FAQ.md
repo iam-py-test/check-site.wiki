@@ -3,7 +3,7 @@ To check the current site, click on the icon to show the popup. Check site will 
 - Verify Check site is installed and enabled
 - Click on the puzzle piece in next to the url (Chromium browsers only) or the <img width='20' src="https://raw.githubusercontent.com/iam-py-test/Assets-001/main/images/arrows.jpeg" alt="arrows" title="Arrows next to the menu"> (Firefox only), and find _Check site_.
 ### How do I check a link?
-To check a link, right click on the link, and then click on the item in the menu labeled _Check link _. If the site you are on has disabled the context menu (i.e. Google Docs), you will be unable to check links via the context menu. 
+To check a link, right click on the link, and then click on the item in the menu labeled _Check link_. If the site you are on has disabled the context menu (i.e. Google Docs), you will be unable to check links via the context menu. 
 ### Why does Check site show one blocklist detected a perfectly safe site?
 If you see that one of the blocklists detected a site that you think is safe, then this means:
 - You are on a site other than what you think you are on (I.e. [phishing](https://en.wikipedia.org/wiki/Phishing))
