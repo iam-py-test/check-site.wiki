@@ -1,7 +1,7 @@
 ### How do I check the current site?
 To check the current site, click on the icon to show the popup. Check site will automatically display ratings. If you don’t see the icon, try these steps:
 - Verify Check site is installed and enabled
-- Click on the puzzle piece in next to the url (Chromium browsers only) or the <img width='20' src="https://raw.githubusercontent.com/iam-py-test/Assets-001/main/images/arrows.jpeg" alt="arrows"> (Firefox only), and find _Check site_.
+- Click on the puzzle piece in next to the url (Chromium browsers only) or the <img width='20' src="https://raw.githubusercontent.com/iam-py-test/Assets-001/main/images/arrows.jpeg" alt="arrows" title="Arrows next to the menu"> (Firefox only), and find _Check site_.
 ### How do I check a link?
 To check a link, right click on the link, and then click on the item in the menu labeled _Check link _. If the site you are on has disabled the context menu (i.e. Google Docs), you will be unable to check links via the context menu. 
 ### Why does Check site show one blocklist detected a perfectly safe site?
