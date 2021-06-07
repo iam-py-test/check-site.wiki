@@ -1,1 +1,1 @@
-Check site - a browser extensions for checking sites and links
+Check site - a browser extension for checking sites and links
