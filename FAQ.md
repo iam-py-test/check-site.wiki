@@ -22,3 +22,7 @@ Try disabling all of your browser extensions, testing it, and then enabling them
 It is also possible that either;
 - All the websites you use have shortened links - if testing a site which definitely does not causes the problem to go away, then this is probably the case
 - There is a bug in Check site; you can detect this if Check site says a link goes to somewhere it does not 
+
+
+### Why do some lists not work offline, but others do?
+This is because some lists are cached for offline use, but this has not yet been implemented for all lists. (Yet)
